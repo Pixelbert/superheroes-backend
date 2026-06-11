@@ -8,8 +8,8 @@ const config: { [key: string]: Knex.Config } = {
     connection: {
       host: process.env.DB_HOST || 'localhost',
       port: parseInt(process.env.DB_PORT || '5432'),
-      user: process.env.DB_USER || 'e106usera',
-      password: process.env.DB_PASSWORD || '123456789',
+      user: process.env.DB_USER || 'postgres',
+      password: process.env.DB_PASSWORD || '12345678',
       database: process.env.DB_NAME || 'superheroedb',
     },
     // Directorios donde Knex buscará archivos
